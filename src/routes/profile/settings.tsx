@@ -1,0 +1,4 @@
+import { createFileRoute } from '@tanstack/react-router'
+import { PublicNav, Footer } from '../../components/BloodLinkLayout'
+export const Route = createFileRoute('/profile/settings')({ component: Page })
+function Page() { return <><PublicNav /><main className="public-page section settings-grid"><article className="panel"><h2>Profile Picture</h2><p>Profile image upload placeholder.</p></article><article className="panel"><h2>Contact Information</h2><p>Email, phone, and emergency contacts.</p></article><article className="panel"><h2>Location Preferences</h2><p>Radius, city, and emergency availability controls.</p></article><article className="panel"><h2>Notification Preferences</h2><p>Push, email, and SMS-ready controls.</p></article><article className="panel"><h2>Privacy Controls</h2><p>Control what data is visible before verified matches.</p></article></main><Footer /></> }
